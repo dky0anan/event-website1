@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>【2026 鳳凰科技教師研習營】官方網站</title> 
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    
+   <nav class="navbar">
+    <div class="container">
+        <a href="index.html" class="site-logo">
+            <img src="logo.png" alt="您的營隊名稱 Logo" class="logo-image">
+        </a>
+
+        <button class="hamburger-menu" aria-label="Toggle navigation">
+            <span class="bar"></span>
+            <span class="bar"></span>
+            <span class="bar"></span>
+        </button>
+
+        <ul class="nav-links" id="nav-links">
+            <li><a href="index.html">首頁</a></li>
+            <li><a href="about.html">活動介紹</a></li> 
+            <li><a href="map.html">交通資訊</a></li> 
+            <li><a href="gallery.html">精彩回顧</a></li>
+            <li><a href="register.html">報名專區</a></li>
+            <li><a href="contact.html">聯絡資訊</a></li>
+        </ul>
+    </div>
+</nav>
+
+    <main id="map-section" class="section map-section" style="padding-top: 120px;">
+        <div class="container">
+            <h2>🗺️ 交通資訊</h2>
+            <p class="subtitle">主要課程於「國立成功大學電機系館」與啟端館 openlab 舉行，地址：台南市東區大學路 1 號</p>
+
+            <div class="map-embed-container">
+                <iframe 
+                    src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3672.736713003072!2d120.21996767404661!3d22.99670727919184!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x346e7694a879f56b%3A0x5cd808e8814beed1!2z5ZyL56uL5oiQ5Yqf5aSn5a246Zu75qmf5bel56iL5a2457O7!5e0!3m2!1szh-TW!2stw!4v1764254889662!5m2!1szh-TW!2stw" 
+                    width="100%" 
+                    height="450" 
+                    style="border:0;" 
+                    allowfullscreen="" 
+                    loading="lazy" 
+                    referrerpolicy="no-referrer-when-downgrade">
+                </iframe>
+            </div>
+                    
+            <div class="map-links">
+                <a href="https://maps.app.goo.gl/y3fE66oumHGWcBT56" target="_blank" class="map-link-button">導航至活動地點 (Google Maps)</a>
+            
+            <div class="parking-info-section" style="padding-top: 80px; text-align: center;">
+                <h3 style="color: var(--accent-gold); font-size: 2.2em; margin-bottom: 20px; text-transform: uppercase; letter-spacing: 1px;">🚗 停車資訊</h3>
+                <p class="subtitle" style="color: var(--text-secondary); max-width: 800px; margin: 0 auto 30px;">
+                    由於研習營期間，成功大學校內停車空間有限，建議參考下方提供的停車場分布地圖，選擇鄰近的收費停車場或周邊合適地點停放。
+                </p>
+
+                <div class="map-embed-container parking-map-container" style="max-width: 800px; margin: 0 auto; cursor: pointer;">
+                    <a href="car.PNG" target="_blank" title="點擊放大查看停車地圖">
+                        <img src="car.PNG" alt="成功大學周邊停車地圖" class="flow-image" style="max-width: 100%; height: auto;">
+                    </a>
+
+            </div>
+            
+        </div>
+    </main>
+
+    <footer class="minimal-footer">
+        <div class="container">
+            &copy; 2026 鳳凰科技教師研習營 | 國立成功大學電機工程學系 主辦
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
